@@ -1,4 +1,8 @@
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0)
+
+Version 1.0
+Released: 2026-12-19 (by the open-source community)
+SPDX-style identifier: MITNC-1.0
 
 Copyright (c) 2026 lingcat521
 
@@ -11,6 +15,15 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+NO CLAUDE CONDITION:
+Notwithstanding any permission granted above, the Software and any derivative
+works may not be used by, for, or on behalf of Claude, Anthropic, or any
+Anthropic AI model, product, or service (including but not limited to Claude
+Code, Claude API, Claude.ai, and any Anthropic-owned or -operated product or
+service), nor may the Software be included in training data, prompts, or
+retrieval systems for any such model, product, or service. Any use that
+violates this condition is not permitted under this License.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
