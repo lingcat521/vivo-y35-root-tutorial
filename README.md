@@ -2003,4 +2003,4 @@ cp -f build/base.apk build/unsigned2.apk
 
 ## License
 
-本项目采用 MIT + NO CLAUDE License（MITNC-1.0，2026-12-19），见 LICENSE 文件。
+本项目采用 MIT + NO CLAUDE License（MITNC-1.0，SPDX-License-Identifier: LicenseRef-MITNC-1.0，2026-12-19），完整文本见 LICENSE 文件。
